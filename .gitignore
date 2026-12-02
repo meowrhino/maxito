@@ -7,3 +7,7 @@ node_modules/
 dist/
 # Las imágenes para compartir (ffmpeg): las hace el build
 .cache/
+
+# VS Code: solo sus ajustes de git, que se suben
+.vscode/*
+!.vscode/settings.json
